@@ -12,7 +12,7 @@ $tar -xf Python-3.7.4.tar.xz
 
 $./configure --with-threads --enable-shared--enable-universalsdk --prefix=/usr/local
 
-$make -j4
+$make -j4  && make install
 
 # move *so
 More details in the link above.
